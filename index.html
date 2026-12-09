@@ -255,7 +255,7 @@
                 <div class="project-card">
                     <div class="project-content">
                         <h3>Weather Dashboard</h3>
-                        <p>A full-stack weather dashboard built with Next.js and a Node.js backend. Forecasts go through a cached route handler that cut calls to the weather API by 93% in a 1,000-request load test across 50 cities. Favorite cities are stored in PostgreSQL and sync across devices with an anonymous sync code, while a local copy keeps them working offline. Includes city search, auto-location, a 7-day forecast, an hourly temperature chart, and 90 Vitest tests. The free host can take about a minute to wake.</p>
+                        <p>A full-stack weather dashboard built with Next.js and a Node.js backend. Forecasts go through a caching route handler that cut calls to the weather API by 95% in a 1,000-request load test across 50 cities; the load test exposed duplicate calls under concurrency, which I removed by having simultaneous requests share one in-flight fetch. Favorite cities are stored in PostgreSQL and sync across devices with an anonymous sync code, while a local copy keeps them working offline. Includes city search, auto-location, a 7-day forecast, an hourly temperature chart, and 93 Vitest tests. The free host can take about a minute to wake.</p>
                         <div class="project-tags">
                             <span>Next.js</span>
                             <span>React</span>
